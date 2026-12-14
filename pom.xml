@@ -20,7 +20,7 @@
     </properties>
 
 
-    <repositories>
+        <repositories>
         <repository>
             <id>spring-milestones</id>
             <name>Spring Milestones</name>
@@ -37,13 +37,10 @@
                 <enabled>false</enabled>
             </releases>
         </repository>
-		<repositories>
-		<repository>
-			<id>github</id>
-			<url>https://github.com</url>
-		</repository>
-</repositories>
-
+        <repository>
+            <id>github</id>
+            <url>https://github.com</url>
+        </repository>
     </repositories>
 
     <dependencies>
