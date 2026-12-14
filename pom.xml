@@ -37,13 +37,22 @@
                 <enabled>false</enabled>
             </releases>
         </repository>
+		<repositories>
+		<repository>
+			<id>github</id>
+			<url>https://github.com</url>
+		</repository>
+</repositories>
 
     </repositories>
 
     <dependencies>
 
-        <!--My dependency-->
-        <!--Write code here-->
+        <dependency>
+			<groupId>org.artifactory</groupId>
+			<artifactId>firstpack</artifactId>
+			<version>1.6</version>
+        </dependency>
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
